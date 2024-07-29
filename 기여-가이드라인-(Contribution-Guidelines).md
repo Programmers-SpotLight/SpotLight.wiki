@@ -24,25 +24,25 @@
 - 코드 수정을 통해 프로젝트에 기여하고 싶다면, 다음 단계를 따라주세요.
   - If you would like to contribute to the project by making code changes, please follow these steps:
 
-#### 1. 저장소 포크 (Fork the Repository)
-- SpotLight 저장소를 포크해주세요.
-  - Fork the SpotLight repository.
+  #### 1. 저장소 포크 (Fork the Repository)
+  - SpotLight 저장소를 포크해주세요.
+    - Fork the SpotLight repository.
 
-#### 2. 브랜치 생성 (Create a Branch)
-- 새로운 기능을 추가하거나 버그를 수정하기 위한 브랜치를 생성해주세요.
-  - Create a new branch for adding new features or fixing bugs.
+  #### 2. 브랜치 생성 (Create a Branch)
+  - 새로운 기능을 추가하거나 버그를 수정하기 위한 브랜치를 생성해주세요.
+    - Create a new branch for adding new features or fixing bugs.
 
-#### 3. 코드 작성 (Write Code)
-- 새로운 기능을 추가하거나 버그를 수정하는 코드를 작성해주세요.
-  - Write code to add new features or fix bugs.
-- 반드시 코드 스타일 가이드를 준수해주세요.
-  - Make sure to adhere to the guidances provided in the code style guide.
+  #### 3. 코드 작성 (Write Code)
+  - 새로운 기능을 추가하거나 버그를 수정하는 코드를 작성해주세요.
+    - Write code to add new features or fix bugs.
+  - 반드시 코드 스타일 가이드를 준수해주세요.
+    - Make sure to adhere to the guidances provided in the code style guide.
 
-#### 4. Pull Request 생성 (Create a Pull Request)
-- 변경 사항을 포함한 Pull Request를 생성해주세요.
-  - Create a pull request that includes the changes you have made.
-- 제공되는 Pull Request 템플릿을 기반으로 작성해주세요
-  - Please utilize the PR template provided by default.
+  #### 4. Pull Request 생성 (Create a Pull Request)
+  - 변경 사항을 포함한 Pull Request를 생성해주세요.
+    - Create a pull request that includes the changes you have made.
+  - 제공되는 Pull Request 템플릿을 기반으로 작성해주세요
+    - Please utilize the PR template provided by default.
 <br />
 
 ## 코드 리뷰 가이드라인 (Code Review Guidelines)
